@@ -1,11 +1,13 @@
-### Hi there 👋 Awet here ! 
 
-🇺🇲 Value-driven software engineer/architect with over 10+ years of experience in software development.
-Versatile background spanning Software development, leadership, CI/CD deployment, product design, DevOps, and Linux OS.
 
-Possesses solid experience in software engineering and a keen understanding of the Software development life cycle and Infrastructure deployment.
+Software engineer and architect with 10+ years of experience, specializing in **Golang**, **Kubernetes**, **PostgreSQL** and **Linux**.
 
-Lead software projects from initial client requirements to final product deployment in cloud environments. 
+🏅 **Certified Kubernetes Administrator (CKA)**
+
+I build Go microservices and single-binary tools, including tools for **penetration testing** and **Linux security**. I deploy and operate services on Kubernetes, troubleshoot down to the Linux layer, and lead projects from client requirements to production in the cloud.
+
+🔧 **example, [steered](https://steered.dev)**: a single-binary Go CLI that diagnoses Kubernetes clusters. It flags CVEs, misconfigurations and exposed secrets, with nothing to install on the cluster.
+
 ```
 backend
  Golang
