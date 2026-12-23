@@ -1,12 +1,10 @@
-
-
 Software engineer and architect with 10+ years of experience, specializing in **Golang**, **Kubernetes**, **PostgreSQL** and **Linux**.
 
 🏅 **Certified Kubernetes Administrator (CKA)**
 
-I build Go microservices and single-binary tools, including tools for **penetration testing** and **Linux security**. I deploy and operate services on Kubernetes, troubleshoot down to the Linux layer, and lead projects from client requirements to production in the cloud.
+I build Go microservices and single-binary tools, including tools for **penetration testing** and **Linux security**. I deploy and operate services on Kubernetes, troubleshoot down to the Linux layer, and ship projects from design to containerized production in the cloud.
 
-🔧 **example, [steered](https://steered.dev)**: a single-binary Go CLI that diagnoses Kubernetes clusters. It flags CVEs, misconfigurations and exposed secrets, with nothing to install on the cluster.
+🔧 **For example, [steered](https://steered.dev)**: a single-binary Go CLI that diagnoses Kubernetes clusters. It flags CVEs, misconfigurations and exposed secrets, with nothing to install on the cluster.
 
 ```
 backend
